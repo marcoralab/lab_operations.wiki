@@ -29,3 +29,71 @@ You need to fill out the following forms to access Minerva. For these forms, use
 
 1.  Sign up for [Minerva Access](https://acctreq.hpc.mssm.edu/)
 1.  Sign the [Minerva HIPAA form](https://hipaaforms.hpc.mssm.edu/). Select "Minerva User" in the drop-down.
+
+# Lab computer setup
+
+## Macintosh Computer
+
+Most computational scientists in the Goate and Marcora laboratories use Macs for everyday computing. We do this because commercial desktop applications such as Microsoft® Office are available, but the Unix-based operating system makes it easy to interface with Minerva, use similar commands, and run non-commercial software. The following guide mostly contains _recommendations_ for setting up your computer, but there are some requirements.
+
+### Basic Requirements
+
+The following requirements must be followed, regardless of personal preferences:
+
+*   Encrypt your mac with FileVault. You should have enabled this during setup, but check the setting in *System Preferences* > *Security & Privacy* > *FileVault*. It should look like this:
+
+![Screenshot of preferences with FileVault enabled](../../blob/master/wiki_resources/screenshots/prefs_filevault_enabled.png)
+
+If it looks like this, click the lock, authenticate and press "Turn On FileVault...". We recommend creating a recovery key and storing it securely in a password manager or a printout instead of using iCloud to unlock the disk.
+
+![Screenshot of preferences with FileVault enabled](../../blob/master/wiki_resources/screenshots/prefs_filevault_disabled.png)
+
+### Homebrew
+
+We recommend using Homebrew to manage packages on your mac from the command line
+
+Install it by running the following:
+
+```zsh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+Then install the packages you will need in the lab.
+
+```
+brew install vim gh
+```
+
+### SSH
+
+#### Accessing your desktop/laptop
+
+Optionally, enable SSH through *System Preferences* > *Sharing* > *Remote Login*. Only do this if you want to access your computer from Minerva or another computer at Sinai.
+
+
+
+### SSHFS configuration
+
+## Linux or Windows
+
+Talk to Brian about setup and developing the wiki for non-Macintosh computers.
+
+# Minerva setup
+
+## SSH
+
+Regenerate your SSH key for privacy and security. This will allow you to log into remote SSH servers including Github. See [the SSH section for all computers](#SSH-all) for more info.
+
+### Optional EC key
+
+# Setup on both desktop/laptop and Minerva
+
+## Anaconda
+
+## SSH
+
+<a name='SSH-all'>
+
+## Github
+
+You should already have installed `gh` on both your computer and on Minerva. In order to make the command and `ssh`-based authentication active on each, run `gh auth login` on both. 
