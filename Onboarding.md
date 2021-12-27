@@ -40,13 +40,23 @@ Most computational scientists in the Goate and Marcora laboratories use Macs for
 
 The following requirements must be followed, regardless of personal preferences:
 
-*   Encrypt your mac with FileVault. You should have enabled this during setup, but check the setting in *System Preferences* > *Security & Privacy* > *FileVault*. It should look like this:
+#### Encryption
+
+Encrypt your mac with FileVault. You should have enabled this during setup, but check the setting in *System Preferences* > *Security & Privacy* > *FileVault*. It should look like this:
 
 [[https://github.com/marcoralab/lab_operations/blob/main/wiki_resources/screenshots/prefs_filevault_enabled.png|alt=Screenshot of preferences with FileVault enabled]]
 
 If it looks like this, click the lock, authenticate and press "Turn On FileVault...". We recommend creating a recovery key and storing it securely in a password manager or a printout instead of using iCloud to unlock the disk.
 
 [[https://github.com/marcoralab/lab_operations/blob/main/wiki_resources/screenshots/prefs_filevault_disabled.png|alt=Screenshot of preferences with FileVault disabled]]
+
+#### Xcode Command Line Tools
+
+The Xcode Command Line Tools include compilers and git. You will need them to do basically anything on the command line. They should take about 8-30 minutes to install, and will unfortunately also install all of Xcode. Run the following to install them:
+
+```zsh
+xcode-select --install
+```
 
 ### Homebrew
 
