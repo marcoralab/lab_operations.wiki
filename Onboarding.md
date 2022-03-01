@@ -80,7 +80,25 @@ brew install vim gh
 
 Optionally, enable SSH through *System Preferences* > *Sharing* > *Remote Login*. Only do this if you want to access your computer from Minerva or another computer at Sinai.
 
+### SSH config file
 
+Add the following to .ssh/config (if the file doesn't exist, make it):
+
+```
+Host minerva
+   HostName minerva12.hpc.mssm.edu
+   User [your username]
+   ForwardX11Trusted yes
+Host *
+   ControlPath ~/.ssh/cm_socket/%r@%h:%p
+   ControlMaster auto
+   ControlPersist 1m
+   Compression yes
+   ServerAliveInterval 240
+   ServerAliveCountMax 2
+```
+
+Then run `mkdir ~/.ssh/cm_socket`.
 
 ### SSHFS configuration
 
