@@ -82,7 +82,9 @@ Optionally, enable SSH through *System Preferences* > *Sharing* > *Remote Login*
 
 ### SSH config file
 
-Add the following to .ssh/config (if the file doesn't exist, make it):
+First, make sure the hidden `.ssh` directory exists in your home directory. You can make it by running `mkdir -p ~/.ssh`
+
+Add the following to `~/.ssh/config` (if the file doesn't exist, make it):
 
 ```
 Host minerva
