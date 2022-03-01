@@ -148,10 +148,10 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 ```
 
-When you are prompted, enter the following as the installation prefix, replacing `[username]` with your Minerva username:
+When you are prompted, enter the following as the installation prefix:
 
 ```
-/sc/arion/work/[username]/conda/
+/sc/arion/work/$USER/conda/
 ```
 
 Make sure you initialize your conda installation at the end.
@@ -159,9 +159,12 @@ Make sure you initialize your conda installation at the end.
 Then create your default conda environment, using the current version of python as the name (e.g. if python 3.11 is the current version, `-n py3.11` instead of `-n py3.10`:
 
 ```
-conda activate base
-conda install mamba
-mamba create -n py3.10 snakemake ipython ipdb jupyterlab biopython visidata mlr flippyr
+. .bashrc # reload your bashrc to make conda work
+conda activate base # activate base environment
+conda install mamba # install mamba for faster installation
+# finally create your new environment
+mamba create -n py3.10 snakemake ipython ipdb jupyterlab biopython visidata mlr flippyr mamba
+conda activate py3.10 # and activate it
 ```
 
 then set it up to load automatically:
@@ -170,7 +173,13 @@ then set it up to load automatically:
 printf "\n\n conda activate py3.10\n" >> .bashrc
 ```
 
-You can also use anaconda to control your R installation.
+You can also optionally use anaconda to control your R installation.
+
+To do that, you can either install in your current standard env (`mamba install`) or make an R specific env (`mamba create -n R4.1`)
+
+```
+mamba create -n R4.1 r-base=4.1 r-essentials
+```
 
 ## SSH
 
