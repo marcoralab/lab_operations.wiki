@@ -163,7 +163,7 @@ Then create your default conda environment, using the current version of python 
 conda activate base # activate base environment
 conda install mamba # install mamba for faster installation
 # finally create your new environment
-mamba create -n py3.10 snakemake ipython ipdb jupyterlab biopython visidata mlr flippyr mamba
+mamba create -n py3.10 snakemake ipython ipdb jupyterlab biopython visidata mlr flippyr mamba gh
 conda activate py3.10 # and activate it
 ```
 
