@@ -120,6 +120,58 @@ Regenerate your SSH key for privacy and security. This will allow you to log int
 
 ## Anaconda
 
+First copy the `.condarc` file in the config_files directory of the repo to your home directory.
+
+### Minerva
+
+Create Anaconda package and environment directories in your work directory:
+
+```bash
+mkdir -p /sc/arion/work/$USER/conda/envs
+mkdir -p /sc/arion/work/$USER/conda/pkgs
+```
+
+### Using on Minerva
+
+Run this to not load the base environment by default:
+
+```
+printf "\n\nauto_activate_base: false\n" >> ~/.condarc
+```
+
+Make sure ~/.condarc already existed.
+
+Then install miniconda3.
+
+```
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+```
+
+When you are prompted, enter the following as the installation prefix, replacing `[username]` with your Minerva username:
+
+```
+/sc/arion/work/[username]/conda/
+```
+
+Make sure you initialize your conda installation at the end.
+
+Then create your default conda environment, using the current version of python as the name (e.g. if python 3.11 is the current version, `-n py3.11` instead of `-n py3.10`:
+
+```
+conda activate base
+conda install mamba
+mamba create -n py3.10 snakemake ipython ipdb jupyterlab biopython visidata mlr flippyr
+```
+
+then set it up to load automatically:
+
+```
+printf "\n\n conda activate py3.10\n" >> .bashrc
+```
+
+You can also use anaconda to control your R installation.
+
 ## SSH
 
 <a name='SSH-all'>
