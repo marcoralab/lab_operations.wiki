@@ -114,8 +114,6 @@ Talk to Brian about setup and developing the wiki for non-Macintosh computers.
 
 Regenerate your SSH key for privacy and security. This will allow you to log into remote SSH servers including Github. See [the SSH section for all computers](#SSH-all) for more info.
 
-### Optional EC key
-
 # Setup on both desktop/laptop and Minerva
 
 ## Anaconda
@@ -163,7 +161,7 @@ Then create your default conda environment, using the current version of python 
 conda activate base # activate base environment
 conda install mamba # install mamba for faster installation
 # finally create your new environment
-mamba create -n py3.10 snakemake ipython ipdb jupyterlab biopython visidata mlr flippyr mamba gh
+mamba create -n py3.10 snakemake ipython ipdb jupyterlab biopython visidata mlr flippyr mamba gh git
 conda activate py3.10 # and activate it
 ```
 
@@ -185,6 +183,31 @@ mamba create -n R4.1 r-base=4.1 r-essentials
 
 <a name='SSH-all'>
 
+First, generate or regenerate ssh keys. Check to see if `~/.ssh/id_rsa.pub` exists. If it exists on Minerva, delete `~/.ssh/id_rsa.pub` and `~/.ssh/id_rsa`, then create a new RSA key by running the following and hitting enter at all the prompts:
+
+```
+rm ~/.ssh/id_rsa*
+ssh-keygen -t rsa -b 4096
+```
+
+If the files already exist on your laptop, you likely do not want to recreate them, so leave them be. If they don't exist, just run the creation step:
+
+```
+ssh-keygen -t rsa -b 4096
+```
+
+Finally, make an Elliptic Curve key for maximum security and ease of copying. This isn't accepted by all servers, but should be used where possible. Hit enter at all the prompts:
+
+```
+ssh-keygen -t ed25519 -a 100
+```
+
+More info can be found [here.](https://medium.com/risan/upgrade-your-ssh-key-to-ed25519-c6e8d60d3c54)
+
 ## Github
 
-You should already have installed `gh` on both your computer and on Minerva. In order to make the command and `ssh`-based authentication active on each, run `gh auth login` on both. 
+You should already have installed `gh` on both your computer and on Minerva. In order to make the command and `ssh`-based authentication active on each, run `gh auth login -p ssh --hostname Github.com` on both. 
+
+When you are prompted, select your public SSH key, and select "Login with a web browser". It will likely say it failed to open a web browser on minerva, so go to https://github.com/login/device and enter the 6 digit one-time code provided on the console.
+
+Then you can use the `gh` API to interact with github repositories.
