@@ -104,6 +104,16 @@ Then run `mkdir ~/.ssh/cm_socket`.
 
 ### SSHFS configuration
 
+Do not restart until you have run all other steps
+
+1. Download MacFUSE and SSHFS from osxfuse.github.io
+1. Install MacFUSE. Don't forget to enable the system extension/kext
+1. Install SSHFS
+1. Run the configuration script in the scripts directory of this repo `scripts/prep_sshfs.sh`
+1. Restart your computer
+
+Now you should be able to connect/reconnect to Minerva by running `mc` and unmount by running `mu`.
+
 ## Linux or Windows
 
 Talk to Brian about setup and developing the wiki for non-Macintosh computers.
