@@ -104,7 +104,15 @@ Then run `mkdir ~/.ssh/cm_socket`.
 
 ### SSHFS configuration
 
-Do not restart until you have run all other steps
+First you must enable system extensions:
+
+1. Shut down your computer.
+1. Hold down your power or touchID button until you enter system recovery.
+1. Log in to system recovery.
+1. Select "Startup Security Utility" from the "Utilities" menu.
+1. Select reduced security to allow system extensions
+
+Restart, and do not restart again until you have run all other steps
 
 1. Download MacFUSE and SSHFS from [here](https://osxfuse.github.io)
 1. Install MacFUSE. Don't forget to enable the system extension/kext
