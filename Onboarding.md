@@ -106,7 +106,7 @@ Then run `mkdir ~/.ssh/cm_socket`.
 
 Do not restart until you have run all other steps
 
-1. Download MacFUSE and SSHFS from osxfuse.github.io
+1. Download MacFUSE and SSHFS from [here](osxfuse.github.io)
 1. Install MacFUSE. Don't forget to enable the system extension/kext
 1. Install SSHFS
 1. Run the configuration script in the scripts directory of this repo `scripts/prep_sshfs.sh`
