@@ -104,12 +104,10 @@ Then run `mkdir ~/.ssh/cm_socket`.
 
 ### SSHFS configuration
 
-First you must enable system extensions:
+First you must enable system extensions (if you have an M1 mac only!):
 
 1. Shut down your computer.
-1. Go into system recovery:
-   - M1 mac: Hold down your power or touchID button until you enter system recovery.
-   - Older Intel mac: Hold down command+r until you see the apple logo, then wait for recovery mode to boot
+1. Hold down your power or touchID button until you enter system recovery.
 1. Log in to system recovery.
 1. Select "Startup Security Utility" from the "Utilities" menu.
 1. Select reduced security to allow system extensions
