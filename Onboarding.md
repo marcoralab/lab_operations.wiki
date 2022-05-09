@@ -171,7 +171,7 @@ bash Miniconda3-latest-Linux-x86_64.sh
 When you are prompted, enter the following as the installation prefix:
 
 ```
-/sc/arion/work/$USER/conda/
+/sc/arion/work/$USER/conda/miniconda3
 ```
 
 Make sure you initialize your conda installation at the end.
