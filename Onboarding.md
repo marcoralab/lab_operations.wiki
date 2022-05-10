@@ -50,6 +50,14 @@ If it looks like this, click the lock, authenticate and press "Turn On FileVault
 
 [[https://github.com/marcoralab/lab_operations/blob/main/wiki_resources/screenshots/prefs_filevault_disabled.png|alt=Screenshot of preferences with FileVault disabled]]
 
+#### VPN Software
+
+Multiple VPN clients exist for MacOS, but we recommend F5Access, available [here](https://apps.apple.com/us/app/f5access/id1243219105?mt=12)
+
+Once installed, run it, click "F5 Access" in the menu bar, then click "Manage VPN Configurations." Add a configuration as shown below, substituting your username.
+
+[[https://github.com/marcoralab/lab_operations/blob/main/wiki_resources/screenshots/f5access.png|alt=Screenshot of f5access config]]
+
 #### Xcode Command Line Tools
 
 The Xcode Command Line Tools include compilers and git. You will need them to do basically anything on the command line. They should take about 8-30 minutes to install, and will unfortunately also install all of Xcode. Run the following to install them:
