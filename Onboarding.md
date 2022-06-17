@@ -191,7 +191,7 @@ Then create your default conda environment, using the current version of python 
 conda activate base # activate base environment
 conda install mamba # install mamba for faster installation
 # finally create your new environment
-mamba create -n py3.10 python=3.10 snakemake ipython ipdb jupyterlab biopython visidata miller flippyr mamba gh git
+mamba create -n py3.10 python=3.10 snakemake ipython ipdb jupyterlab biopython visidata miller flippyr mamba gh git code-server
 conda activate py3.10 # and activate it
 ```
 
@@ -206,7 +206,7 @@ You can also optionally use anaconda to control your R installation.
 To do that, you can either install in your current standard env (`mamba install`) or make an R specific env (`mamba create -n R4.1`)
 
 ```
-mamba create -n R4.1 r-base=4.1 r-essentials
+mamba create -n R4.1 r-base=4.1 r-essentials r-languageserver 
 ```
 
 ### MacOS computer
