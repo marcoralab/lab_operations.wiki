@@ -8,6 +8,8 @@ The form can be submitted multiple times (once for each publication).
 
 [**_Click here to fill it out_**](https://forms.gle/wjpCvVgN6CgUyUBP9)
 
+If Alison is not the last author and analysis did not happen here, the form does not need to be filled.
+
 # Other folders on Minerva
 
 There is a separate spreadsheet that stores paths, descriptions and other information about directories requiring special attention as you offboard. Please include all directories that meet any of these criteria, even if they have been part of a publication:
