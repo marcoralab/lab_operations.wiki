@@ -187,7 +187,7 @@ Make sure you initialize your conda installation at the end.
 Then create your default conda environment, using the current version of python as the name (e.g. if python 3.11 is the current version, `-n py3.11` instead of `-n py3.10`:
 
 ```
-. .bashrc # reload your bashrc to make conda work
+. ~/.bashrc # reload your bashrc to make conda work
 conda activate base # activate base environment
 conda install mamba # install mamba for faster installation
 # finally create your new environment
