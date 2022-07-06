@@ -192,7 +192,7 @@ conda activate base # activate base environment
 conda install -y mamba # install mamba for faster installation
 mamba init
 # finally create your new environment
-mamba create -y -n py3.10 python=3.10 snakemake ipython ipdb jupyterlab biopython visidata miller flippyr mamba gh git code-server
+mamba create -y -n py3.10 python=3.10 snakemake ipython ipdb jupyterlab biopython visidata miller flippyr mamba gh git code-server vim radian
 conda activate py3.10 # and activate it
 ```
 
