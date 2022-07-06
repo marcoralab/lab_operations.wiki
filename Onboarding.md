@@ -189,9 +189,10 @@ Then create your default conda environment, using the current version of python 
 ```
 . ~/.bashrc # reload your bashrc to make conda work
 conda activate base # activate base environment
-conda install mamba # install mamba for faster installation
+conda install -y mamba # install mamba for faster installation
+mamba init
 # finally create your new environment
-mamba create -n py3.10 python=3.10 snakemake ipython ipdb jupyterlab biopython visidata miller flippyr mamba gh git code-server
+mamba create -y -n py3.10 python=3.10 snakemake ipython ipdb jupyterlab biopython visidata miller flippyr mamba gh git code-server
 conda activate py3.10 # and activate it
 ```
 
