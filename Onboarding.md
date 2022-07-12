@@ -199,7 +199,7 @@ conda activate py3.10 # and activate it
 then set it up to load automatically:
 
 ```
-printf "\n\n conda activate py3.10\n" >> .bashrc
+printf "\n\n conda activate py3.10\n" >> ~/.bashrc
 ```
 
 You can also optionally use anaconda to control your R installation.
