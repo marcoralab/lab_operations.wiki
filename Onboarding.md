@@ -79,7 +79,7 @@ Install it by running the following:
 Then install the packages you will need in the lab.
 
 ```
-brew install vim gh
+brew install vim gh wget
 ```
 
 ### SSH
