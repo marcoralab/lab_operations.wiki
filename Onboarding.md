@@ -161,6 +161,13 @@ Then you can use the `gh` API to interact with github repositories.
 
 We have automated scripts to download and install Anaconda, along with config files and scripts.
 
+If you are running the scripts on Minerva, they will fail on the login node. Please go to the download node and increase your thread limit to run them:
+
+```bash
+ssh li03c01
+ulimit -u 8096
+```
+
 For most shells, run the following:
 
 ```bash
