@@ -28,12 +28,11 @@ R packages are available in the `conda-forge` anaconda repo. **Please *do not* u
 
 ### Installing CRAN packages
 
-If you would normally install a package with `BiocManager::install()`, it is a 
-Bioconductor package, and will be on anaconda as `r-[package name in lower case]`. For example, `dplyr` is `r-dplyr`.
+If you would normally install a package with `install.packages()`, it is a CRAN package, and will be on anaconda as `r-[package name in lower case]`. For example, `dplyr` is `r-dplyr`.
 
-### Installing CRAN packages
+### Installing Bioconductor packages
 
-If you would normally install a package with `install.packages()`, it is a CRAN package, and will be on anaconda as `bioconductor-[package name in lower case]`. For example, `GENESIS` is `bioconductor-genesis`.
+If you would normally install a package with `BiocManager::install()`, it is a Bioconductor package, and will be on anaconda as `bioconductor-[package name in lower case]`. For example, `GENESIS` is `bioconductor-genesis`.
 
 
 # Environments
