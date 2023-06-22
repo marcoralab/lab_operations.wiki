@@ -66,22 +66,6 @@ The Xcode Command Line Tools include compilers and git. You will need them to do
 xcode-select --install
 ```
 
-### Homebrew
-
-We recommend using Homebrew to manage packages on your mac from the command line
-
-Install it by running the following:
-
-```zsh
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
-
-Then install the packages you will need in the lab.
-
-```
-brew install vim gh wget
-```
-
 ### SSH
 
 #### Accessing your desktop/laptop
