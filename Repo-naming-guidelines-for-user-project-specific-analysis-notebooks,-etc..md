@@ -1,1 +1,0 @@
-<minerva_username>.<YYYY-MM-DD>.<project_id_no_dots>
