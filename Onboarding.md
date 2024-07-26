@@ -115,11 +115,11 @@ You can get it [from the windows store](https://apps.microsoft.com/store/detail/
 
 We have automated scripts to download and install Anaconda, along with config files and scripts.
 
-If you are running the scripts on Minerva, they will fail on the login node. Please go to the download node and increase your thread limit to run them:
+If you are running the scripts on Minerva, they will fail on the login node. Please start an interactive job to run them:
 
 ```bash
-ssh li03c01
-ulimit -u 8096
+ml proxies
+bsub -P acc_LOAD -q premium -R span[hosts=1] -R rusage[mem=16000] -W 24 -n 1 -Is $SHELL
 ```
 
 For most shells, run the following:
