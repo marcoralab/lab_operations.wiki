@@ -141,9 +141,7 @@ Due to usability and lab management issues with directly archiving, please use t
 * Leaves a list of deleted files in the directory
 * Makes a central database of archived files for the lab
 
-It can be found here: https://github.com/BEFH/archiving
-
-Documentation is not yet written for the archiving script, and there may be issues with archiving extremely large directories (> 1 TiB), but this will be developed further shortly.
+It can be found here along with extensive documentation: https://github.com/BEFH/archiving
 
 # Copying and moving files
 
