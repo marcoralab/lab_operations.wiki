@@ -119,7 +119,7 @@ If you are running the scripts on Minerva, they will fail on the login node. Ple
 
 ```bash
 ml proxies
-bsub -P acc_LOAD -q premium -R span[hosts=1] -R rusage[mem=16000] -W 24 -n 1 -Is $SHELL
+bsub -P acc_LOAD -q premium -R span[hosts=1] -R rusage[mem=16000] -W 240 -n 1 -Is $SHELL
 ```
 
 For most shells, run the following:
