@@ -34,6 +34,17 @@ If you would normally install a package with `install.packages()`, it is a CRAN 
 
 If you would normally install a package with `BiocManager::install()`, it is a Bioconductor package, and will be on anaconda as `bioconductor-[package name in lower case]`. For example, `GENESIS` is `bioconductor-genesis`.
 
+### Pinning R version
+
+Mamba and Condo will try to install the latest version of any packages requested. That means that it will usually try to update the R version if a new version is available. Because of this, always add `r-base=[VERSION] to your list of packages to install. If not, always confirm that the R version is not accidentally changing. The overall installation command might look like this:
+
+```bash
+mamba install r-base=4.2 bioconductor-genesis r-ggrepel
+```
+
+### Make sure you are in the correct environment
+
+Anaconda and Mamba are designed to easily create different environments for different analyses. If you open a new terminal to install packages, even within RStudio, please make sure you are in the correct environment before installing your R packages.
 
 # Environments
 
